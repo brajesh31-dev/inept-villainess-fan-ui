@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-flower-place-labels",
+  "version": "0.1.0",
+  "description": "Create sample flower festival place labels with distinct titles and decorative color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-place-labels.css",
+    "flower-place-labels.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "flower-place-labels"
+  }
+}
