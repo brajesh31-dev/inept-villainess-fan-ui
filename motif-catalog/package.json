@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-motif-catalog",
+  "version": "0.1.0",
+  "description": "Filter a fictional embroidered motif catalog by theme and sort printed codes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "motif-catalog.css",
+    "motif-catalog.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "motif-catalog"
+  }
+}
