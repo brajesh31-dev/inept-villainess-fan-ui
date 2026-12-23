@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/inept-villainess-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional lotus pink and gold silk folio components inspired by Though I Am an Inept Villainess, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "silk-diptych",
+    "thread-palette",
+    "weave-comparison",
+    "flower-symmetry",
+    "ribbon-order",
+    "silk-proportion",
+    "motif-catalog",
+    "poetry-scroll",
+    "verse-order",
+    "stationery-seal",
+    "letter-envelope",
+    "letter-folders",
+    "calligraphy-proof",
+    "garden-gathering",
+    "flower-place-labels",
+    "craft-supply-count",
+    "lantern-paper-pattern",
+    "garden-display-map",
+    "festival-print-program",
+    "lotus-medallion",
+    "plum-gold-palette",
+    "flower-tile-puzzle",
+    "poetry-bookmarks",
+    "palace-border-proof",
+    "folio-chapters"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "silk-folio",
+    "embroidery-arts",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
