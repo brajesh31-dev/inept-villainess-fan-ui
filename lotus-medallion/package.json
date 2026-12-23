@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-lotus-medallion",
+  "version": "0.1.0",
+  "description": "Design a decorative lotus medallion by adjusting petal count and ink color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lotus-medallion.css",
+    "lotus-medallion.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "lotus-medallion"
+  }
+}
