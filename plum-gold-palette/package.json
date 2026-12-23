@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-plum-gold-palette",
+  "version": "0.1.0",
+  "description": "Compare decorative plum and gold ink swatches with an editable split proportion.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "plum-gold-palette.css",
+    "plum-gold-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "plum-gold-palette"
+  }
+}
