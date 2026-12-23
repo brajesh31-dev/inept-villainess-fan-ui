@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-silk-proportion",
+  "version": "0.1.0",
+  "description": "Compare decorative silk print dimensions and preserve selected aspect ratio.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "silk-proportion.css",
+    "silk-proportion.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "silk-proportion"
+  }
+}
