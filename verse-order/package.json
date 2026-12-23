@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-verse-order",
+  "version": "0.1.0",
+  "description": "Arrange four original sample verse slips in a chosen sequential pattern and check.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "verse-order.css",
+    "verse-order.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "verse-order"
+  }
+}
