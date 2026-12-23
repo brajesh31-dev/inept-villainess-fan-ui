@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-letter-folders",
+  "version": "0.1.0",
+  "description": "File fictional correspondence notes into category folders and filter or remove entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-folders.css",
+    "letter-folders.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "letter-folders"
+  }
+}
