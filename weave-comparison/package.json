@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-weave-comparison",
+  "version": "0.1.0",
+  "description": "Compare two purely decorative textile print patterns, each with a selectable motif density.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "weave-comparison.css",
+    "weave-comparison.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "weave-comparison"
+  }
+}
