@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-garden-gathering",
+  "version": "0.1.0",
+  "description": "Plan fictional peaceful garden gathering activities by date and time and display chronological program.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "garden-gathering.css",
+    "garden-gathering.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "garden-gathering"
+  }
+}
