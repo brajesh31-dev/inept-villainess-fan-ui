@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-calligraphy-proof",
+  "version": "0.1.0",
+  "description": "Adjust sample decorative calligraphy font size and line spacing with actual live text.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "calligraphy-proof.css",
+    "calligraphy-proof.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "calligraphy-proof"
+  }
+}
