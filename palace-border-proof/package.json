@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-palace-border-proof",
+  "version": "0.1.0",
+  "description": "Adjust actual decorative CSS stationery border width, style and ink.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "palace-border-proof.css",
+    "palace-border-proof.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "palace-border-proof"
+  }
+}
