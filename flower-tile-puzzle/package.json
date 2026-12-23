@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-flower-tile-puzzle",
+  "version": "0.1.0",
+  "description": "Solve an ornamental four-tile print by swapping positions and checking the pattern sequence.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-tile-puzzle.css",
+    "flower-tile-puzzle.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "flower-tile-puzzle"
+  }
+}
