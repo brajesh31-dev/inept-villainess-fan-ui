@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-festival-print-program",
+  "version": "0.1.0",
+  "description": "Calculate printed program sheet counts from mock pages and copies, with optional double-sided printing.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-print-program.css",
+    "festival-print-program.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "festival-print-program"
+  }
+}
