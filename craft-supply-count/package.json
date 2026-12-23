@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-craft-supply-count",
+  "version": "0.1.0",
+  "description": "Calculate total mock craft supplies from kit count and sample per-kit quantities.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "craft-supply-count.css",
+    "craft-supply-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "craft-supply-count"
+  }
+}
