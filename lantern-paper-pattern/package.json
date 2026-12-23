@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-lantern-paper-pattern",
+  "version": "0.1.0",
+  "description": "Arrange decorative lantern illustration motifs in a graphic row with configurable count and alternating palette.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-paper-pattern.css",
+    "lantern-paper-pattern.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "lantern-paper-pattern"
+  }
+}
