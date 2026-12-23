@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-thread-palette",
+  "version": "0.1.0",
+  "description": "Compare three decorative silk color swatches and count distinct inks.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "thread-palette.css",
+    "thread-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "thread-palette"
+  }
+}
