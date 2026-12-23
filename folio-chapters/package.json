@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-folio-chapters",
+  "version": "0.1.0",
+  "description": "Manage a fictional court arts folio with adding, selecting and removing chapter tabs.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "folio-chapters.css",
+    "folio-chapters.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "folio-chapters"
+  }
+}
