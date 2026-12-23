@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ineptvillainess-silk-diptych",
+  "version": "0.1.0",
+  "description": "Compose a two-panel illustrated silk folio by selecting original Reirin and Keigetsu motif cards, then adjust decorative geometric trim, gold intensity and border width. Undo each applied design.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "silk-diptych.css",
+    "silk-diptych.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/inept-villainess-fan-ui.git",
+    "directory": "silk-diptych"
+  }
+}
