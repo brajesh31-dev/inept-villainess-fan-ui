@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-paper-pattern",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "lantern-paper-pattern.js",
+    "style": "lantern-paper-pattern.css",
+    "art": "assets/lantern-paper-pattern.webp",
+    "sha256": {
+      "index.html": "0c9381ddf27fc6f3d36c2dc7d69977b74fa27290c3ab150954507eaad49f7040",
+      "lantern-paper-pattern.js": "e1748079322efb1b1fde904e8cf8a944706161dfb36f0278c16b00d98bdac0ae",
+      "lantern-paper-pattern.css": "fec20ef896836e86895b13c7f599098c0ee1d59da2c034a9ac30f92dbd54d125",
+      "assets/lantern-paper-pattern.webp": "1b400ba684734e908bff9c6082cc14b265ace6d2403e9cdd1019b6d775aaaece"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-lantern-paper-pattern",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#palette",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "palette"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "2",
+        "max": "12",
+        "value": "6"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#lanterns",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "lanterns",
+        "class": "lanterns"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Count slider and palette select rebuild alternating decorative spans. Palette Lotus and gold uses pink/gold, other option plum/cream; summary count independent of color. No real lantern production, lighting or export."
+}
