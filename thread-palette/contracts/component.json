@@ -1,0 +1,59 @@
+{
+  "component": "thread-palette",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-thread-palette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#c6a15c"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a44f79"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#73446f"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "palette": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: color1",
+    "b": "input: color2",
+    "c": "input: color3"
+  },
+  "runtime": "thread-palette.js",
+  "illustration": "assets/thread-palette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
