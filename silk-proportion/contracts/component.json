@@ -1,0 +1,70 @@
+{
+  "component": "silk-proportion",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-silk-proportion",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "25",
+        "max": "100",
+        "value": "60"
+      }
+    },
+    "ratio": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Square"
+        },
+        {
+          "value": "1.5",
+          "label": "3:2"
+        },
+        {
+          "value": "2",
+          "label": "2:1"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fabric": {
+      "tag": "div",
+      "attributes": {
+        "class": "fabric"
+      }
+    },
+    "size": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "width": "input: relative visual width",
+    "ratio": "input: width/height ratio"
+  },
+  "runtime": "silk-proportion.js",
+  "illustration": "assets/silk-proportion.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
