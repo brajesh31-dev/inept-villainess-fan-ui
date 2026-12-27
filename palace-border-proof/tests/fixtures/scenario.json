@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "component": "palace-border-proof",
+  "scenario": "Source-specific Palace Border Proof native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 PX \u00b7 DOUBLE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX \u00b7 DOUBLE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#style",
+        "value": "dashed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX \u00b7 DASHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#494b73"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 PX \u00b7 DASHED"
+        },
+        {
+          "kind": "value",
+          "selector": "#ink",
+          "expected": "#494b73"
+        }
+      ]
+    }
+  ]
+}
