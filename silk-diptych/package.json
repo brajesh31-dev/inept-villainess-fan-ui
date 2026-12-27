@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-silk-diptych",
   "version": "0.1.0",
+  "private": true,
   "description": "Compose a two-panel illustrated silk folio by selecting original Reirin and Keigetsu motif cards, then adjust decorative geometric trim, gold intensity and border width. Undo each applied design.",
   "license": "MIT",
   "files": [
