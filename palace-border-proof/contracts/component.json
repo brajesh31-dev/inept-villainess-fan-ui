@@ -1,0 +1,72 @@
+{
+  "component": "palace-border-proof",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-palace-border-proof",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "12",
+        "value": "4"
+      }
+    },
+    "style": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "double",
+          "label": "double"
+        },
+        {
+          "value": "solid",
+          "label": "solid"
+        },
+        {
+          "value": "dashed",
+          "label": "dashed"
+        }
+      ]
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#c6a15c"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "proof": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "width": "input: CSS px width",
+    "style": "input: CSS border style",
+    "ink": "input: border color"
+  },
+  "runtime": "palace-border-proof.js",
+  "illustration": "assets/palace-border-proof.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
