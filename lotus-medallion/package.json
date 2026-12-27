@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-lotus-medallion",
   "version": "0.1.0",
+  "private": true,
   "description": "Design a decorative lotus medallion by adjusting petal count and ink color.",
   "license": "MIT",
   "files": [
