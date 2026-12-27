@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "letter-folders",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "letter-folders.js",
+    "style": "letter-folders.css",
+    "art": "assets/letter-folders.webp",
+    "sha256": {
+      "index.html": "4efcbc58cc2b0577813af0e663e7e24fcb77738a4e4c3e372709e54e16cd1444",
+      "letter-folders.js": "ceb21bb1795983d387fdba495a16cdb6b90e468fe3c37909c2182b2f395fb395",
+      "letter-folders.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94",
+      "assets/letter-folders.webp": "fd3e778cdb83dc925194fde48cc5a51e0339f29e7855e787a610fe10b5337767"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-letter-folders",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "value": "Garden invitation",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#folder",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "folder"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#view",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "view"
+      }
+    },
+    {
+      "selector": "#letters",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "letters",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#letters",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "letters",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trimmed nonempty title and selected folder appends object; duplicates permitted, input retained. View filters by folder or All, count is visible matching rows only. Remove deletes matching object identity, not all duplicate names; changing view never removes hidden records. No mail sending or real correspondence."
+}
