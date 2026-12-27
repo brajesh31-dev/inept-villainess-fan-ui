@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-flower-place-labels",
   "version": "0.1.0",
+  "private": true,
   "description": "Create sample flower festival place labels with distinct titles and decorative color.",
   "license": "MIT",
   "files": [
