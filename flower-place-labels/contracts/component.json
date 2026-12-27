@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-place-labels",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-place-labels.js",
+    "style": "flower-place-labels.css",
+    "art": "assets/flower-place-labels.webp",
+    "sha256": {
+      "index.html": "0a4b75ff8a18efa8c9b75c64c66b8edc4fa487872b661a1be2d6eb96de167f66",
+      "flower-place-labels.js": "90b5164eaf3520e8ba74842d726b454daa0c780ae5640b815b98a5ef069a26f4",
+      "flower-place-labels.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b",
+      "assets/flower-place-labels.webp": "5337761eb168cdeebe9e86c7f9946e5441ea3b44cc5365918971f90f2ebd56fc"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-flower-place-labels",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "value": "Lotus table",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#shade",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shade"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#labels",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "labels",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#labels",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "labels",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Trim nonempty title, reject duplicates case-insensitively. Add stores title/shade, appends card, sets Label added. Remove splices current index and redraws; removal does not clear previous status. No print file, actual event guests or invitations."
+}
