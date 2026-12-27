@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-display-map",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-display-map.js",
+    "style": "garden-display-map.css",
+    "art": "assets/garden-display-map.webp",
+    "sha256": {
+      "index.html": "5259e1896729a56dabce817d0a7b173098a06a05a8d24b07d2a7be0efafbefb2",
+      "garden-display-map.js": "138331dec88353b07f2db07f785b6e01a6df8d4b92f7095ac0f7d10736e24d25",
+      "garden-display-map.css": "a35b7f6dfac4f4d6c2649f497c7b818a17391aae22556cffe3997606b19ade9e",
+      "assets/garden-display-map.webp": "88c9039d234888dc46739980a7ead19ed4312338af572878a924d5f35e874bb1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-garden-display-map",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#display",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "display"
+      }
+    },
+    {
+      "selector": "#garden",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "garden",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#garden",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "garden",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Six mock area slots initialized Empty. Clicking places selected display; duplicate display moved from old slot to chosen slot. Existing target display displaced, not relocated. Empty clears only selected area; Clear resets all. Fictional layout only, not real route or event setup."
+}
