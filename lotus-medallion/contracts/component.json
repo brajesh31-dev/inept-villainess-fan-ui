@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "component": "lotus-medallion",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "lotus-medallion.js",
+    "style": "lotus-medallion.css",
+    "art": "assets/lotus-medallion.webp",
+    "sha256": {
+      "index.html": "4b1652f2397a3033ed06629087cde2d319a514203cc1414638638eb02d3f4023",
+      "lotus-medallion.js": "a6b0840a8f9ed10f3cb774dc817f52ef94a0309215fc0e0bf141ee56e7a384bc",
+      "lotus-medallion.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b",
+      "assets/lotus-medallion.webp": "ac989e7e7e309b48f339dc9ab3fe2d1dc7bbd50cbf180095d4a62ef15755c76f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-lotus-medallion",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "count",
+        "type": "range",
+        "min": "4",
+        "max": "16",
+        "value": "8"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ink",
+        "type": "color",
+        "value": "#a44f79"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#lotus",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "lotus",
+        "viewbox": "0 0 240 240",
+        "aria-label": "Decorative lotus medallion"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Count 4–16 and native ink rebuild backing circle, repeated rotated ellipse petals and center. Low-opacity overlapping petal shapes decorative only; summary petal count unaffected by color. No official emblem, credential, botanical identification or export."
+}
