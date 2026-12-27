@@ -1,0 +1,1147 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "repo": "brajesh31-dev/inept-villainess-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "38aa8de70d37ac3bac962c5d04f848dea00abd51c3f7005d1838195d00429487",
+  "umbrellaBaseName": "inept-villainess-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "silk-diptych",
+      "reasons": [
+        "CSS references excluded fan artwork assets/silk-diptych.webp; JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "silk-diptych/silk-diptych.js": "754fdadba9762b0f3fd74fdc43d71e2c9d5c6c0fee61129bec239e75381767dc",
+        "silk-diptych/silk-diptych.css": "2d4743fb2a7b184b3abb9aec1b51ea5e7215fd0d6aa2faba0c2b39e6f422d76f"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "calligraphy-proof",
+      "baseName": "ineptvillainess-calligraphy-proof",
+      "description": "Adjust sample decorative calligraphy font size and line spacing with actual live text.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Sample lettering for a decorative proof."
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "24",
+          "min": "16",
+          "max": "40"
+        },
+        {
+          "id": "line",
+          "element": "input",
+          "type": "range",
+          "value": "17",
+          "min": "12",
+          "max": "24"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "calligraphy-proof/calligraphy-proof.js": "3b9a15de8187acdcc064742f6e33a9812ba365f6ac098e7bd3c6fda830e38cfb",
+        "calligraphy-proof/calligraphy-proof.css": "8b060e0ffed148e8673e8f6ad15a2cbcd49b3be59a146b1a1f225a0acfa71cc4"
+      }
+    },
+    {
+      "slug": "craft-supply-count",
+      "baseName": "ineptvillainess-craft-supply-count",
+      "description": "Calculate total mock craft supplies from kit count and sample per-kit quantities.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "supplies",
+          "element": "div"
+        },
+        {
+          "id": "kits",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "20"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "ribbon",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "craft-supply-count/craft-supply-count.js": "05c942863e59c77c6a30eec1caf4d2ceb89390d3869216de099203045069eb43",
+        "craft-supply-count/craft-supply-count.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "festival-print-program",
+      "baseName": "ineptvillainess-festival-print-program",
+      "description": "Calculate printed program sheet counts from mock pages and copies, with optional double-sided printing.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sheets",
+          "element": "p"
+        },
+        {
+          "id": "detail",
+          "element": "div"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "6",
+          "min": "1",
+          "max": "40"
+        },
+        {
+          "id": "copies",
+          "element": "input",
+          "type": "number",
+          "value": "15",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "duplex",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-print-program/festival-print-program.js": "3fea845a2a301acbffb0cf4858544e7b818682be8c263dcfd26e16b89a21c46e",
+        "festival-print-program/festival-print-program.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "flower-place-labels",
+      "baseName": "ineptvillainess-flower-place-labels",
+      "description": "Create sample flower festival place labels with distinct titles and decorative color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Lotus table",
+          "maxlength": "40"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "Pink"
+            },
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Plum"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-place-labels/flower-place-labels.js": "90b5164eaf3520e8ba74842d726b454daa0c780ae5640b815b98a5ef069a26f4",
+        "flower-place-labels/flower-place-labels.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "flower-symmetry",
+      "baseName": "ineptvillainess-flower-symmetry",
+      "description": "Stamp a decorative symmetrical fabric grid; toggle mirror mode and undo edits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "div"
+        },
+        {
+          "id": "ink",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Lotus"
+            },
+            {
+              "value": "Plum"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-symmetry/flower-symmetry.js": "cf1f2cb115a7aae19db2e05a807beedc92bbbbb2cb0491a6dc7076edbcf74ab3",
+        "flower-symmetry/flower-symmetry.css": "8b8f70ff43159fc7fa58367c48398877dbd7ec1fd47379d7832ec419e3527bab"
+      }
+    },
+    {
+      "slug": "flower-tile-puzzle",
+      "baseName": "ineptvillainess-flower-tile-puzzle",
+      "description": "Solve an ornamental four-tile print by swapping positions and checking the pattern sequence.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-tile-puzzle/flower-tile-puzzle.js": "0214b307dc78d288e70593f5843be3e13009fb96dca4f97b9db79444816e6e70",
+        "flower-tile-puzzle/flower-tile-puzzle.css": "5ca7391da263c1c8f9c7679dca634aab6da4dc72be2c13986c24308e4aef4fad"
+      }
+    },
+    {
+      "slug": "folio-chapters",
+      "baseName": "ineptvillainess-folio-chapters",
+      "description": "Manage a fictional court arts folio with adding, selecting and removing chapter tabs.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tabs",
+          "element": "div"
+        },
+        {
+          "id": "active",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Lotus garden",
+          "maxlength": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "remove",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "folio-chapters/folio-chapters.js": "73dfb1e907291fd3a6d3dbfa5f8534e43d543e236a6dde043148794dd0c8fc4f",
+        "folio-chapters/folio-chapters.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "garden-display-map",
+      "baseName": "ineptvillainess-garden-display-map",
+      "description": "Place decorative fictional garden display cards in a six-cell paper plan and move unique items.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "garden",
+          "element": "div"
+        },
+        {
+          "id": "display",
+          "element": "select",
+          "options": [
+            {
+              "value": "Poetry"
+            },
+            {
+              "value": "Silk"
+            },
+            {
+              "value": "Flowers"
+            },
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Empty"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-display-map/garden-display-map.js": "138331dec88353b07f2db07f785b6e01a6df8d4b92f7095ac0f7d10736e24d25",
+        "garden-display-map/garden-display-map.css": "a35b7f6dfac4f4d6c2649f497c7b818a17391aae22556cffe3997606b19ade9e"
+      }
+    },
+    {
+      "slug": "garden-gathering",
+      "baseName": "ineptvillainess-garden-gathering",
+      "description": "Plan fictional peaceful garden gathering activities by date and time and display chronological program.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "events",
+          "element": "div"
+        },
+        {
+          "id": "activity",
+          "element": "input",
+          "value": "Poetry reading",
+          "maxlength": "40"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-gathering/garden-gathering.js": "7a1939809571ed7500068ffdaef1e6a0b8f7b17df6dc72f74bf293e9aec7986a",
+        "garden-gathering/garden-gathering.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "lantern-paper-pattern",
+      "baseName": "ineptvillainess-lantern-paper-pattern",
+      "description": "Arrange decorative lantern illustration motifs in a graphic row with configurable count and alternating palette.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lanterns",
+          "element": "div"
+        },
+        {
+          "id": "palette",
+          "element": "select",
+          "options": [
+            {
+              "value": "Lotus and gold"
+            },
+            {
+              "value": "Plum and cream"
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-paper-pattern/lantern-paper-pattern.js": "e1748079322efb1b1fde904e8cf8a944706161dfb36f0278c16b00d98bdac0ae",
+        "lantern-paper-pattern/lantern-paper-pattern.css": "fec20ef896836e86895b13c7f599098c0ee1d59da2c034a9ac30f92dbd54d125"
+      }
+    },
+    {
+      "slug": "letter-envelope",
+      "baseName": "ineptvillainess-letter-envelope",
+      "description": "Preview ornamental letter envelope proportions and a decorative flap using SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "envelope",
+          "element": "svg",
+          "viewbox": "0 0 240 200",
+          "aria-label": "Decorative envelope"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "20",
+          "max": "90"
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "#f0d4dc"
+            },
+            {
+              "value": "#f4e1d0"
+            },
+            {
+              "value": "#e9d8e8"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "letter-envelope/letter-envelope.js": "03925885e82e7dd05221af82f9c518e4decc2420d526025b5c22561031c90738",
+        "letter-envelope/letter-envelope.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "letter-folders",
+      "baseName": "ineptvillainess-letter-folders",
+      "description": "File fictional correspondence notes into category folders and filter or remove entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "letters",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Garden invitation",
+          "maxlength": "40"
+        },
+        {
+          "id": "folder",
+          "element": "select",
+          "options": [
+            {
+              "value": "Invitations"
+            },
+            {
+              "value": "Poetry"
+            },
+            {
+              "value": "Craft"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "view",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Invitations"
+            },
+            {
+              "value": "Poetry"
+            },
+            {
+              "value": "Craft"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "letter-folders/letter-folders.js": "ceb21bb1795983d387fdba495a16cdb6b90e468fe3c37909c2182b2f395fb395",
+        "letter-folders/letter-folders.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "lotus-medallion",
+      "baseName": "ineptvillainess-lotus-medallion",
+      "description": "Design a decorative lotus medallion by adjusting petal count and ink color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lotus",
+          "element": "svg",
+          "viewbox": "0 0 240 240",
+          "aria-label": "Decorative lotus medallion"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "8",
+          "min": "4",
+          "max": "16"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#a44f79"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lotus-medallion/lotus-medallion.js": "a6b0840a8f9ed10f3cb774dc817f52ef94a0309215fc0e0bf141ee56e7a384bc",
+        "lotus-medallion/lotus-medallion.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "motif-catalog",
+      "baseName": "ineptvillainess-motif-catalog",
+      "description": "Filter a fictional embroidered motif catalog by theme and sort printed codes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Flower"
+            },
+            {
+              "value": "Geometry"
+            },
+            {
+              "value": "Butterfly"
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "Title"
+            },
+            {
+              "value": "Code"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "motif-catalog/motif-catalog.js": "d52bc77c0e86d415f7966cf93d51cc50b92ec29f80aa33276518e892adac3b13",
+        "motif-catalog/motif-catalog.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "palace-border-proof",
+      "baseName": "ineptvillainess-palace-border-proof",
+      "description": "Adjust actual decorative CSS stationery border width, style and ink.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "style",
+          "element": "select",
+          "options": [
+            {
+              "value": "double"
+            },
+            {
+              "value": "solid"
+            },
+            {
+              "value": "dashed"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#c6a15c"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "palace-border-proof/palace-border-proof.js": "ffe9a2321ff55b08e5ab3c04c41983fd7e14e8231b1a5f830cd39dcf5f425988",
+        "palace-border-proof/palace-border-proof.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "plum-gold-palette",
+      "baseName": "ineptvillainess-plum-gold-palette",
+      "description": "Compare decorative plum and gold ink swatches with an editable split proportion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatch",
+          "element": "div"
+        },
+        {
+          "id": "ratio",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#73446f"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#c6a15c"
+        },
+        {
+          "id": "split",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "plum-gold-palette/plum-gold-palette.js": "c078434b3c2e8a6e4a68ddd4fa27c34cdba146224d9f42ab36c95680bef7544c",
+        "plum-gold-palette/plum-gold-palette.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "poetry-bookmarks",
+      "baseName": "ineptvillainess-poetry-bookmarks",
+      "description": "Create fictional poetry bookmarks with titles and page numbers, display sorted entries and remove them.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bookmarks",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Golden lotus",
+          "maxlength": "40"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "poetry-bookmarks/poetry-bookmarks.js": "0fed7e4a1e8c6c8933b6514365e0b26fc485652017c770baaa97b7888a9dd462",
+        "poetry-bookmarks/poetry-bookmarks.css": "fd4d6d55d1f03b86b1b49016268f7904d7280f60bf684b49181a6125e47aa2b9"
+      }
+    },
+    {
+      "slug": "poetry-scroll",
+      "baseName": "ineptvillainess-poetry-scroll",
+      "description": "Compose a fictional short poem with live scroll preview and local text export.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "scroll",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "h2"
+        },
+        {
+          "id": "verse",
+          "element": "p"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Lotus morning",
+          "maxlength": "40"
+        },
+        {
+          "id": "poem",
+          "element": "textarea",
+          "maxlength": "300",
+          "value": "Sample text for a decorative folio."
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "poetry-scroll/poetry-scroll.js": "5f4e1440d6f6ce26badea6e5e771d863fbc868d490ceeb632dd1cb12331a8d60",
+        "poetry-scroll/poetry-scroll.css": "5cd692cb2406a936587def3148d68c6b35f87903daa92d8b5d54a560bd90da91"
+      }
+    },
+    {
+      "slug": "ribbon-order",
+      "baseName": "ineptvillainess-ribbon-order",
+      "description": "Add decorative ribbon swatches and reorder them with undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ribbons",
+          "element": "div"
+        },
+        {
+          "id": "ribbon",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gold"
+            },
+            {
+              "value": "Lotus"
+            },
+            {
+              "value": "Plum"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ribbon-order/ribbon-order.js": "4b207d88acf8e827dfe7ff78ed93aba67de1fece0216e5ec3baef39145ef6bdf",
+        "ribbon-order/ribbon-order.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "silk-proportion",
+      "baseName": "ineptvillainess-silk-proportion",
+      "description": "Compare decorative silk print dimensions and preserve selected aspect ratio.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fabric",
+          "element": "div"
+        },
+        {
+          "id": "size",
+          "element": "p"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "25",
+          "max": "100"
+        },
+        {
+          "id": "ratio",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "1.5"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "silk-proportion/silk-proportion.js": "25d25d7ed052055bb5b7a059743f4406fc88a63e00626f37ebf9cf1a33cfd298",
+        "silk-proportion/silk-proportion.css": "922d9b871e4bb57cf76f56748e6408f8bad5f08f4f88441ed16ad211ae2bc804"
+      }
+    },
+    {
+      "slug": "stationery-seal",
+      "baseName": "ineptvillainess-stationery-seal",
+      "description": "Design a fictional letter seal using decorative shape, color and initials, not official insignia.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seal",
+          "element": "svg",
+          "viewbox": "0 0 220 200",
+          "aria-label": "Decorative fictional letter seal"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#a44f79"
+        },
+        {
+          "id": "initials",
+          "element": "input",
+          "value": "CA",
+          "maxlength": "3"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-seal/stationery-seal.js": "8941e7fff63621e5bba542dbd10fa20a05b964fb952c5f0f3586b8a153282d1b",
+        "stationery-seal/stationery-seal.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b"
+      }
+    },
+    {
+      "slug": "thread-palette",
+      "baseName": "ineptvillainess-thread-palette",
+      "description": "Compare three decorative silk color swatches and count distinct inks.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "palette",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#c6a15c"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#a44f79"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "color",
+          "value": "#73446f"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "thread-palette/thread-palette.js": "0e5cb5f795e37a3d52724094486ae2b77c6146dac1890dfa318aef61e9835f33",
+        "thread-palette/thread-palette.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "verse-order",
+      "baseName": "ineptvillainess-verse-order",
+      "description": "Arrange four original sample verse slips in a chosen sequential pattern and check.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "verses",
+          "element": "div"
+        },
+        {
+          "id": "check",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "verse-order/verse-order.js": "c6605ea1e77708ee3949267ae6c9d1596fa183c1145de1be5a79556b5bcc3709",
+        "verse-order/verse-order.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94"
+      }
+    },
+    {
+      "slug": "weave-comparison",
+      "baseName": "ineptvillainess-weave-comparison",
+      "description": "Compare two purely decorative textile print patterns, each with a selectable motif density.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "weaves",
+          "element": "div"
+        },
+        {
+          "id": "left",
+          "element": "div"
+        },
+        {
+          "id": "right",
+          "element": "div"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "6",
+          "max": "30"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "6",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "weave-comparison/weave-comparison.js": "67fd2a1bdd215db3ad5992be30d669408aed14771ab39b11fd5e4a5c326d8d92",
+        "weave-comparison/weave-comparison.css": "60db1cb85896bb6535d898d44fe6930a85f11255749a5b4c4f7d5292995fcb22"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs use neutral consumer-authored text in Poetry Scroll/Calligraphy Proof and decorative initials CA for Stationery Seal, not franchise content or official credential. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
