@@ -1,0 +1,58 @@
+{
+  "component": "poetry-bookmarks",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-poetry-bookmarks",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "Golden lotus"
+      }
+    },
+    "page": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "12"
+      }
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "bookmarks": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "title": "read trimmed fictional label on Add",
+    "page": "read whole model page on Add",
+    "add": "click: append valid pair"
+  },
+  "runtime": "poetry-bookmarks.js",
+  "illustration": "assets/poetry-bookmarks.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
