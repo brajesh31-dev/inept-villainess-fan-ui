@@ -1,0 +1,28 @@
+
+name: Candidate archive or installed code problem
+description: Report an exact verified artifact or runtime issue.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, name, version, source SHA and digest
+      description: Local archive or actual verified registry identity.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Individual/umbrella actual installed path and native behavior
+      description: Response path/bytes, compatible synthetic host, expected/observed state.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Reporting scope
+      options:
+        - label: No protected art, private correspondence, named source data or credentials included.
+          required: true
+        - label: Offline archive readiness and actual registry availability distinguished.
+          required: true
