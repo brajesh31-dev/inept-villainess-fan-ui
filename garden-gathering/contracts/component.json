@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-gathering",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-gathering.js",
+    "style": "garden-gathering.css",
+    "art": "assets/garden-gathering.webp",
+    "sha256": {
+      "index.html": "7fae67e1ca8ec0b3df022d863a110b543244156d36069d2d1013bfee2640d795",
+      "garden-gathering.js": "7a1939809571ed7500068ffdaef1e6a0b8f7b17df6dc72f74bf293e9aec7986a",
+      "garden-gathering.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94",
+      "assets/garden-gathering.webp": "bc24b955a47a737a28b057da43fdd3490dbd25f484af3bb277bd822c17acf0c6"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-garden-gathering",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#activity",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "activity",
+        "value": "Poetry reading",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#time",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "time",
+        "type": "time",
+        "value": "15:00"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#events",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "events",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#events",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "events",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add requires trimmed activity and nonempty native time; stores separate objects and sorts display by time string, equal times/duplicates allowed. Remove deletes selected object identity, field values retained. Invalid input silently adds nothing. No conflict check, actual gathering, invitations or reminders."
+}
