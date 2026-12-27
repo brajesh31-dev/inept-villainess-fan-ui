@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-festival-print-program",
   "version": "0.1.0",
+  "private": true,
   "description": "Calculate printed program sheet counts from mock pages and copies, with optional double-sided printing.",
   "license": "MIT",
   "files": [
