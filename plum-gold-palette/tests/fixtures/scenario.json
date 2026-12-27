@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "component": "plum-gold-palette",
+  "scenario": "Source-specific Plum Gold Palette native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#ratio",
+      "expected": "50% / 50%"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "#73446F \u00b7 #C6A15C"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "25% / 75%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "0% / 100%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "100% / 0%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#c6a15c"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "#C6A15C \u00b7 #C6A15C"
+        }
+      ]
+    }
+  ]
+}
