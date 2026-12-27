@@ -1,0 +1,64 @@
+{
+  "component": "ribbon-order",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-ribbon-order",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "ribbon": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Gold",
+          "label": "Gold"
+        },
+        {
+          "value": "Lotus",
+          "label": "Lotus"
+        },
+        {
+          "value": "Plum",
+          "label": "Plum"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "ribbons": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "ribbon": "read selected label on Add",
+    "add": "click: append snapshot edit",
+    "undo": "click: restore previous array"
+  },
+  "runtime": "ribbon-order.js",
+  "illustration": "assets/ribbon-order.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
