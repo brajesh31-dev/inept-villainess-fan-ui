@@ -1,0 +1,63 @@
+{
+  "component": "weave-comparison",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-weave-comparison",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "6",
+        "max": "30",
+        "value": "12"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "6",
+        "max": "30",
+        "value": "18"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "weaves": {
+      "tag": "div",
+      "attributes": {
+        "class": "weaves"
+      }
+    },
+    "left": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "right": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: left decorative tile size",
+    "b": "input: right decorative tile size"
+  },
+  "runtime": "weave-comparison.js",
+  "illustration": "assets/weave-comparison.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
