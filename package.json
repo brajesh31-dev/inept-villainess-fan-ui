@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/inept-villainess-fan-ui",
   "version": "0.1.0",
+  "private": true,
   "description": "25 original functional lotus pink and gold silk folio components inspired by Though I Am an Inept Villainess, unofficial fan UI.",
   "license": "MIT",
   "files": [
