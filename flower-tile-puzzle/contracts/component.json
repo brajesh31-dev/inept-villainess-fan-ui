@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-tile-puzzle",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-tile-puzzle.js",
+    "style": "flower-tile-puzzle.css",
+    "art": "assets/flower-tile-puzzle.webp",
+    "sha256": {
+      "index.html": "d65f5f85e541ebac5db4d689611587beacca2556e483e7d40d6543cc9cce5a25",
+      "flower-tile-puzzle.js": "0214b307dc78d288e70593f5843be3e13009fb96dca4f97b9db79444816e6e70",
+      "flower-tile-puzzle.css": "5ca7391da263c1c8f9c7679dca634aab6da4dc72be2c13986c24308e4aef4fad",
+      "assets/flower-tile-puzzle.webp": "6f33f119157707d3eeba5644b7e5897947ad15184fd9411b1eeb95a719fca88d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-flower-tile-puzzle",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#tiles",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tiles",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#check",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "check"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tiles",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tiles",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four numbered tiles start 2,1,4,3. First click selects position, second swaps with selected; same tile twice clears selection by no-op swap. Check compares full ordering; prior result remains stale after swaps until Check again. Reset restores start and clears result."
+}
