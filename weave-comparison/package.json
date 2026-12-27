@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-weave-comparison",
   "version": "0.1.0",
+  "private": true,
   "description": "Compare two purely decorative textile print patterns, each with a selectable motif density.",
   "license": "MIT",
   "files": [
