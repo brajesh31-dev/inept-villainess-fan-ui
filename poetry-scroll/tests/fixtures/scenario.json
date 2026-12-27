@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "component": "poetry-scroll",
+  "scenario": "Source-specific Poetry Scroll native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#verse",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper note"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title",
+          "expected": "Paper note"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#poem",
+        "value": "Fold paper.\nSet aside."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "22 CHARS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#poem",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARS"
+        },
+        {
+          "kind": "text",
+          "selector": "#verse",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
