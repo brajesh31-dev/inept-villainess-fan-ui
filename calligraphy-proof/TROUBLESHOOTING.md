@@ -1,0 +1,11 @@
+# Troubleshooting Calligraphy Proof
+
+| Symptom | Review |
+|---|---|
+| Initial model absent | Check [markup](index.html), [script](calligraphy-proof.js) and load order. |
+| Programmatic value unchanged | Dispatch actual native event, not just property assignment. |
+| State unexpected | Native sample text mirrors literally using textContent; size sets inline px and line slider divided by ten sets unitless lineHeight. Summary reports numeric settings, even empty text. No font export, authentic handwriting generation or external content. |
+| Reload lost state | Expected local source behavior. |
+| Missing source art | Existing authorized illustrated assets excluded from strict archive. |
+
+Report revision, browser, width, exact native steps and observed/expected text using invented sample inputs only. [Testing](TESTING.md)
