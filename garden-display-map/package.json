@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-garden-display-map",
   "version": "0.1.0",
+  "private": true,
   "description": "Place decorative fictional garden display cards in a six-cell paper plan and move unique items.",
   "license": "MIT",
   "files": [
