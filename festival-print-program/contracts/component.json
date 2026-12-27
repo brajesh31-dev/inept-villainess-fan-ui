@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "component": "festival-print-program",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "festival-print-program.js",
+    "style": "festival-print-program.css",
+    "art": "assets/festival-print-program.webp",
+    "sha256": {
+      "index.html": "fa9858a1ae13b0f6ab7552def7c6410065006ca64c608c27e93c70e8cfc3b749",
+      "festival-print-program.js": "3fea845a2a301acbffb0cf4858544e7b818682be8c263dcfd26e16b89a21c46e",
+      "festival-print-program.css": "4583017cfd463225f705091a29bb29ad85909c381cf73a897bf8b1278b453c94",
+      "assets/festival-print-program.webp": "f2e7f80e7df94e914fa9530afa74e06ddc6dbe7f00273376336ecc027d32799c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-festival-print-program",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#pages",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "pages",
+        "type": "number",
+        "min": "1",
+        "max": "40",
+        "value": "6"
+      }
+    },
+    {
+      "selector": "#copies",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "copies",
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "15"
+      }
+    },
+    {
+      "selector": "#duplex",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "duplex",
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sheets",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "sheets",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#detail",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "detail",
+        "class": "paper"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native pages 1–40, copies 1–200 must be integers. Duplex computes ceiling pages/2 per copy, otherwise pages. Invalid quantity sets Check quantities but leaves previous detail unchanged; blank coerces zero and fails. No print file/export, actual printing order or manufacturing guidance."
+}
