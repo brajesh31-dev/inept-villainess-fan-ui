@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "component": "silk-diptych",
+  "scenario": "Source-specific Silk Diptych native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LOTUS DOTS \u00b7 8 PX"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#motifs button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#trim",
+        "value": "Gold stripes"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOTUS DOTS \u00b7 8 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOTUS DOTS \u00b7 8 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "GOLD STRIPES \u00b7 12 PX"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOTUS DOTS \u00b7 8 PX"
+        },
+        {
+          "kind": "value",
+          "selector": "#width",
+          "expected": "8"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "14"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOTUS DOTS \u00b7 8 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#side",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#width",
+          "expected": "8"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LOTUS DOTS \u00b7 8 PX"
+        }
+      ]
+    }
+  ]
+}
