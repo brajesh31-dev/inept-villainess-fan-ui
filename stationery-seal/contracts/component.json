@@ -1,0 +1,71 @@
+{
+  "component": "stationery-seal",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-stationery-seal",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "shape": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Circle",
+          "label": "Circle"
+        },
+        {
+          "value": "Diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "Square",
+          "label": "Square"
+        }
+      ]
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a44f79"
+      }
+    },
+    "initials": {
+      "tag": "input",
+      "attributes": {
+        "value": "LR",
+        "maxlength": "3"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "seal": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 220 200",
+        "aria-label": "Decorative fictional letter seal"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "shape": "input: choose decorative shape",
+    "ink": "input: set CSS color fill",
+    "initials": "input: uppercase decorative text"
+  },
+  "runtime": "stationery-seal.js",
+  "illustration": "assets/stationery-seal.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
