@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-lantern-paper-pattern",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange decorative lantern illustration motifs in a graphic row with configurable count and alternating palette.",
   "license": "MIT",
   "files": [
