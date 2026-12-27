@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "motif-catalog",
+  "scenario": "Source-specific Motif Catalog native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 MOTIFS"
+    },
+    {
+      "kind": "count",
+      "selector": "#catalog .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "Flower"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 MOTIFS"
+        },
+        {
+          "kind": "text",
+          "selector": "#catalog .card:first-child",
+          "expected": "Lotus \u00b7 Flower \u00b7 D04"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "Code"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#catalog .card:first-child",
+          "expected": "Peony \u00b7 Flower \u00b7 A01"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "Geometry"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MOTIFS"
+        },
+        {
+          "kind": "text",
+          "selector": "#catalog .card",
+          "expected": "Diamond \u00b7 Geometry \u00b7 B03"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "All"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 MOTIFS"
+        }
+      ]
+    }
+  ]
+}
