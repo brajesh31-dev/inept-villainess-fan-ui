@@ -1,0 +1,73 @@
+{
+  "component": "motif-catalog",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-motif-catalog",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "theme": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Flower",
+          "label": "Flower"
+        },
+        {
+          "value": "Geometry",
+          "label": "Geometry"
+        },
+        {
+          "value": "Butterfly",
+          "label": "Butterfly"
+        }
+      ]
+    },
+    "sort": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Title",
+          "label": "Title"
+        },
+        {
+          "value": "Code",
+          "label": "Code"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "catalog": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "theme": "change: select toy category",
+    "sort": "change: title/code ordering"
+  },
+  "runtime": "motif-catalog.js",
+  "illustration": "assets/motif-catalog.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
