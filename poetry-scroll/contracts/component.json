@@ -1,0 +1,63 @@
+{
+  "component": "poetry-scroll",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-poetry-scroll",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Lotus morning",
+        "maxlength": "40"
+      }
+    },
+    "poem": {
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "300"
+      }
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "scroll": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "title": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "verse": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "input: title preview",
+    "poem": "input: body preview and char count",
+    "export": "click: existing plaintext download request"
+  },
+  "runtime": "poetry-scroll.js",
+  "illustration": "assets/poetry-scroll.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
