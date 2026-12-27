@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-verse-order",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange four original sample verse slips in a chosen sequential pattern and check.",
   "license": "MIT",
   "files": [
