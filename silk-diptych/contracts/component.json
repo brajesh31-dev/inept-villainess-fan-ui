@@ -1,0 +1,121 @@
+{
+  "component": "silk-diptych",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-silk-diptych",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "side": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "0",
+          "label": "Left leaf"
+        },
+        {
+          "value": "1",
+          "label": "Right leaf"
+        }
+      ]
+    },
+    "trim": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Lotus dots",
+          "label": "Lotus dots"
+        },
+        {
+          "value": "Gold stripes",
+          "label": "Gold stripes"
+        },
+        {
+          "value": "Diamond weave",
+          "label": "Diamond weave"
+        }
+      ]
+    },
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "16",
+        "value": "8"
+      }
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#c6a15c"
+      }
+    },
+    "apply": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "motifs": {
+      "tag": "div",
+      "attributes": {
+        "class": "motifs"
+      }
+    },
+    "diptych": {
+      "tag": "div",
+      "attributes": {
+        "class": "diptych"
+      }
+    },
+    "left": {
+      "tag": "div",
+      "attributes": {
+        "class": "silk"
+      }
+    },
+    "right": {
+      "tag": "div",
+      "attributes": {
+        "class": "silk"
+      }
+    },
+    "caption": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "side": "change: select leaf and redraw committed state",
+    "trim": "read native option on Apply",
+    "width": "read requested CSS padding on Apply",
+    "ink": "read chosen CSS ink on Apply",
+    "apply": "click: commit trim snapshot",
+    "undo": "click: restore prior design"
+  },
+  "runtime": "silk-diptych.js",
+  "illustration": "assets/silk-diptych.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
