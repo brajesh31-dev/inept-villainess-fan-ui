@@ -1,0 +1,68 @@
+{
+  "component": "plum-gold-palette",
+  "baseline": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "package": "@brajesh31-dev/ineptvillainess-plum-gold-palette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#73446f"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#c6a15c"
+      }
+    },
+    "split": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "50"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "swatch": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper",
+        "style": "height:160px"
+      }
+    },
+    "ratio": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: first CSS color",
+    "b": "input: second CSS color",
+    "split": "input: first share percentage"
+  },
+  "runtime": "plum-gold-palette.js",
+  "illustration": "assets/plum-gold-palette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
