@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "component": "calligraphy-proof",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "calligraphy-proof.js",
+    "style": "calligraphy-proof.css",
+    "art": "assets/calligraphy-proof.webp",
+    "sha256": {
+      "index.html": "301d676e719277621703a0c36ef7d0b0a0575b255c02db769a9f1c11996908f7",
+      "calligraphy-proof.js": "3b9a15de8187acdcc064742f6e33a9812ba365f6ac098e7bd3c6fda830e38cfb",
+      "calligraphy-proof.css": "8b060e0ffed148e8673e8f6ad15a2cbcd49b3be59a146b1a1f225a0acfa71cc4",
+      "assets/calligraphy-proof.webp": "b62a6daec56efcedbad79b15f575a02397ec8e05d8dcc58a6f8fc1b27cd64193"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-calligraphy-proof",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#text",
+      "domType": "HTMLTextAreaElement",
+      "markupAttributes": {
+        "id": "text",
+        "maxlength": "150"
+      }
+    },
+    {
+      "selector": "#size",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "size",
+        "type": "range",
+        "min": "16",
+        "max": "40",
+        "value": "24"
+      }
+    },
+    {
+      "selector": "#line",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "line",
+        "type": "range",
+        "min": "12",
+        "max": "24",
+        "value": "17"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#proof",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "proof",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native sample text mirrors literally using textContent; size sets inline px and line slider divided by ten sets unitless lineHeight. Summary reports numeric settings, even empty text. No font export, authentic handwriting generation or external content."
+}
