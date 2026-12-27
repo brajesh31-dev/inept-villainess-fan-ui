@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "component": "folio-chapters",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "folio-chapters.js",
+    "style": "folio-chapters.css",
+    "art": "assets/folio-chapters.webp",
+    "sha256": {
+      "index.html": "bd9531ed9faca26ed79621128eaaf05e1d529b0f12604e264e23b5c449905613",
+      "folio-chapters.js": "73dfb1e907291fd3a6d3dbfa5f8534e43d543e236a6dde043148794dd0c8fc4f",
+      "folio-chapters.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b",
+      "assets/folio-chapters.webp": "ad598b98292d890413cdc0f9ef2472a1fdce359a42d7143410d1070627f5cb94"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-folio-chapters",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "value": "Lotus garden",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#remove",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "remove"
+      }
+    },
+    {
+      "selector": "#tabs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tabs",
+        "class": "actions"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tabs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tabs",
+        "class": "actions"
+      }
+    },
+    {
+      "selector": "#active",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "active",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Initial Silk/Poetry/Letters, active index zero. Add trims nonempty title, case-sensitive uniqueness, appends and selects. Remove deletes active entry; index clamped to remaining range; empty shows No chapters/disabled remove. No undo or manuscript storage."
+}
