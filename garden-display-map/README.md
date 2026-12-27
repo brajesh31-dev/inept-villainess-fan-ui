@@ -1,5 +1,40 @@
 # Garden Display Map
 
+![Existing authorized source illustration](assets/garden-display-map.webp)
+
 Place decorative fictional garden display cards in a six-cell paper plan and move unique items.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional palace silk folio only.
+[API](API.md) · [USAGE](USAGE.md) · [ACCESSIBILITY](ACCESSIBILITY.md) · [INTEGRATION](INTEGRATION.md) · [DESIGN-TOKENS](DESIGN-TOKENS.md) · [DATA-CONTRACT](DATA-CONTRACT.md) · [TROUBLESHOOTING](TROUBLESHOOTING.md) · [TESTING](TESTING.md)
+
+## Actual interaction
+
+Six mock area slots initialized Empty. Clicking places selected display; duplicate display moved from old slot to chosen slot. Existing target display displaced, not relocated. Empty clears only selected area; Clear resets all. Fictional layout only, not real route or event setup.
+
+Six labelled area buttons and count of nonempty slots.
+
+Open [index.html](index.html) or serve authorized source. The deferred [classic script](garden-display-map.js) uses native document-wide selectors. No runtime dependencies, exported API, custom element, persistence or network. Reload restores local values.
+
+## Native controls and outputs
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#display` | `HTMLSelectElement` |  |
+| `#garden` | `HTMLDivElement` |  |
+| `#clear` | `HTMLButtonElement` |  |
+
+| Selector | Native element | Markup constraints |
+|---|---|---|
+| `#garden` | `HTMLDivElement` |  |
+| `#summary` | `HTMLSpanElement` |  |
+
+## Distribution and rights
+
+Proposed strict v0.1.0 exact original JS/CSS plus software license/package metadata only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, source-only types and media. Compatible authorized host markup required. Actual publication pending; public npm submission deferred.
+
+Only after verified actual publication, visibility and authentication:
+
+```sh
+npm install @brajesh31-dev/ineptvillainess-garden-display-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+Original generated fan-inspired illustration; unofficial project not endorsed by rights holders. MIT covers original software, not anime IP or artwork. [LICENSE](LICENSE) · [repository README](../README.md). Fictional craft, paper and ornamental models only.
