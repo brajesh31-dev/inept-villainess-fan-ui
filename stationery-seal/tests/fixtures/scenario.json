@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "stationery-seal",
+  "scenario": "Source-specific Stationery Seal native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CIRCLE \u00b7 LR"
+    },
+    {
+      "kind": "count",
+      "selector": "#seal circle",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#initials",
+        "value": "ab"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CIRCLE \u00b7 AB"
+        },
+        {
+          "kind": "text",
+          "selector": "#seal text",
+          "expected": "AB"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Diamond"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DIAMOND \u00b7 AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#seal polygon",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "Square"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "SQUARE \u00b7 AB"
+        },
+        {
+          "kind": "count",
+          "selector": "#seal rect",
+          "expected": 1
+        }
+      ]
+    }
+  ]
+}
