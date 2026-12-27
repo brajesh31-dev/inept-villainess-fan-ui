@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "craft-supply-count",
+  "scenario": "Native kits, paper per kit and ribbon per kit multiplied into two model counts, summary total n×(p+r). Every input redraws two cards. No purchases, craft safety, stock management or actual inventory.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "20 ITEMS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#kits",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#paper",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "30 ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ribbon",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25 ITEMS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
