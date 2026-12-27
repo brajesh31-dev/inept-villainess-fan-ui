@@ -1,0 +1,31 @@
+
+name: Reproducible native control bug
+description: Report a fictional model or gallery interaction defect.
+title: "[Bug]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and exact source revision
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Synthetic reproduction
+      description: Input sequence, browser and viewport; no personal records, official marks or harmful guidance.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected versus observed state
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Reporting boundaries
+      options:
+        - label: No secrets, protected art, private correspondence or credential deception.
+          required: true
