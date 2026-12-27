@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-symmetry",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "flower-symmetry.js",
+    "style": "flower-symmetry.css",
+    "art": "assets/flower-symmetry.webp",
+    "sha256": {
+      "index.html": "e832f316ba7b7d2065bc96c22d3059de1f6015adbb60e907d83a4bb6c13c0e06",
+      "flower-symmetry.js": "cf1f2cb115a7aae19db2e05a807beedc92bbbbb2cb0491a6dc7076edbcf74ab3",
+      "flower-symmetry.css": "8b8f70ff43159fc7fa58367c48398877dbd7ec1fd47379d7832ec419e3527bab",
+      "assets/flower-symmetry.webp": "0715cd29e57a20b264e98ea5fdac3280f32208a14bb8d1618a257e6413b3596f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-flower-symmetry",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#ink",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "ink"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "mirror",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#grid",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "grid",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#grid",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "grid",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Sixteen cells with selected ink. Each stamp snapshots grid, sets selected cell and horizontal mirror partner if enabled. Stamping same ink still snapshots; mirror toggle applies only future stamps, not existing grid. Undo restores previous snapshot; no erase tool or export. Pure decorative puzzle."
+}
