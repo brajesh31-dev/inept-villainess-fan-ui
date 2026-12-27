@@ -29,9 +29,9 @@ Open [index.html](index.html) or serve authorized source. The deferred [classic 
 
 ## Distribution and rights
 
-Proposed strict v0.1.0 exact original JS/CSS plus software license/package metadata only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, source-only types and media. Compatible authorized host markup required. Actual publication pending; public npm submission deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus software license/package metadata only. Excludes HTML, artwork, neutral substitutes, examples, fixtures, source-only types and media. Compatible authorized host markup required. The GitHub package version and named release were verified; public npm submission deferred.
 
-Only after verified actual publication, visibility and authentication:
+With appropriate GitHub Packages authentication, install the verified edition:
 
 ```sh
 npm install @brajesh31-dev/ineptvillainess-festival-print-program@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
