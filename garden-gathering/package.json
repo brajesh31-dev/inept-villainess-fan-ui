@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/ineptvillainess-garden-gathering",
   "version": "0.1.0",
+  "private": true,
   "description": "Plan fictional peaceful garden gathering activities by date and time and display chronological program.",
   "license": "MIT",
   "files": [
