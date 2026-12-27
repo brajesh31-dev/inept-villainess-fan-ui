@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "component": "thread-palette",
+  "scenario": "Source-specific Thread Palette native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 DISTINCT THREADS"
+    },
+    {
+      "kind": "count",
+      "selector": "#palette .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#a44f79"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DISTINCT THREADS"
+        },
+        {
+          "kind": "text",
+          "selector": "#palette .card:first-child",
+          "expected": "#A44F79"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "#a44f79"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 DISTINCT THREADS"
+        },
+        {
+          "kind": "count",
+          "selector": "#palette .card",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#c6a15c"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 DISTINCT THREADS"
+        }
+      ]
+    }
+  ]
+}
