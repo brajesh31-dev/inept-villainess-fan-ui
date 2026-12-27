@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "component": "silk-proportion",
+  "scenario": "Source-specific Silk Proportion native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#size",
+      "expected": "60 \u00d7 60.0 units"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "1.5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#size",
+          "expected": "60 \u00d7 40.0 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "75"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#size",
+          "expected": "75 \u00d7 50.0 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#size",
+          "expected": "75 \u00d7 37.5 units"
+        }
+      ]
+    }
+  ]
+}
