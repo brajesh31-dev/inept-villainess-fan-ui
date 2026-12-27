@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "letter-envelope",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "letter-envelope.js",
+    "style": "letter-envelope.css",
+    "art": "assets/letter-envelope.webp",
+    "sha256": {
+      "index.html": "476d63d42a6c9ac2dc3ebbd5e840a6cd192aa3924f14461e2887e8f0fbaf7843",
+      "letter-envelope.js": "03925885e82e7dd05221af82f9c518e4decc2420d526025b5c22561031c90738",
+      "letter-envelope.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b",
+      "assets/letter-envelope.webp": "18ea9b9b27e8618e69165142aefa7afe5b878c6e21caeb444007f56ef9e784a4"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-letter-envelope",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#height",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "height",
+        "type": "range",
+        "min": "20",
+        "max": "90",
+        "value": "50"
+      }
+    },
+    {
+      "selector": "#shade",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "shade"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#envelope",
+      "domType": "SVGSVGElement",
+      "markupAttributes": {
+        "id": "envelope",
+        "viewbox": "0 0 240 200",
+        "aria-label": "Decorative envelope"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Flap height and shade rebuild fixed SVG rectangle and triangular flap path. Summary height in abstract units, not actual dimensions, folding instructions, postal compliance or export."
+}
