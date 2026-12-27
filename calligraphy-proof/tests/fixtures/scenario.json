@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "calligraphy-proof",
+  "scenario": "Native sample text mirrors literally using textContent; size sets inline px and line slider divided by ten sets unitless lineHeight. Summary reports numeric settings, even empty text. No font export, authentic handwriting generation or external content.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "24 PX · 1.7 LINE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "32"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "32 PX · 1.7 LINE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#line",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "32 PX · 2.0 LINE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Sample paper"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#proof",
+          "expected": "Sample paper"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
