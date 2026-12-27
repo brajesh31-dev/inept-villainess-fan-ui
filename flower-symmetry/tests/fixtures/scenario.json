@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "flower-symmetry",
+  "scenario": "Sixteen cells with selected ink. Each stamp snapshots grid, sets selected cell and horizontal mirror partner if enabled. Stamping same ink still snapshots; mirror toggle applies only future stamps, not existing grid. Undo restores previous snapshot; no erase tool or export. Pure decorative puzzle.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 STAMPS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#mirror",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STAMPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Cell 1 blank"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STAMPS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
