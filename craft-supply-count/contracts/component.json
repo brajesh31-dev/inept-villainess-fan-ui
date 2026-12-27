@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "craft-supply-count",
+  "baselineCommit": "3f0bbf266f8169cb6e6b8b123b42b841735c0313",
+  "source": {
+    "entry": "index.html",
+    "script": "craft-supply-count.js",
+    "style": "craft-supply-count.css",
+    "art": "assets/craft-supply-count.webp",
+    "sha256": {
+      "index.html": "12ddb38476ea025e8f18115d338cd4c0ab4765a2e70b38ee52e35d7f0d642166",
+      "craft-supply-count.js": "05c942863e59c77c6a30eec1caf4d2ceb89390d3869216de099203045069eb43",
+      "craft-supply-count.css": "9b3eb7378b49b9810e6c2d8c2958ba79cd22eacdf893ebaed9748cbf10bf996b",
+      "assets/craft-supply-count.webp": "959c96d02c59798314c7285c9823d3f2a0c58f152e242f124bfaad61f7980b0e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ineptvillainess-craft-supply-count",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#kits",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "kits",
+        "type": "range",
+        "min": "1",
+        "max": "20",
+        "value": "4"
+      }
+    },
+    {
+      "selector": "#paper",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "paper",
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "3"
+      }
+    },
+    {
+      "selector": "#ribbon",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "ribbon",
+        "type": "range",
+        "min": "1",
+        "max": "10",
+        "value": "2"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#supplies",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "supplies",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native kits, paper per kit and ribbon per kit multiplied into two model counts, summary total n×(p+r). Every input redraws two cards. No purchases, craft safety, stock management or actual inventory."
+}
