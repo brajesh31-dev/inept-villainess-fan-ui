@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "component": "weave-comparison",
+  "scenario": "Source-specific Weave Comparison native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 PX / 18 PX"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "24"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 18 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "24"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 24 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 PX / 24 PX"
+        }
+      ]
+    }
+  ]
+}
