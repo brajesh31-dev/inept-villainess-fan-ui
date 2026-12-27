@@ -13,4 +13,4 @@ At 930, 390, 320px check initial and post-action overflow, longer synthetic stri
 
 ## Strict host context
 
-Strict original-code candidate excludes all HTML/art and holds Silk Diptych, leaving 24 generic native IIFEs. Consumer supplies compatible native labels/markup and independent art, reviews actual contrast/focus and isolated document. Do not assume source keyboard evidence transfers to arbitrary markup. Installed JS/CSS path provenance and browser behavior checks separate from accessibility conformance. See [Testing](TESTING.md), [Architecture](ARCHITECTURE.md) and [Support](../SUPPORT.md).
+Verified original-code GitHub edition excludes all HTML/art and holds Silk Diptych, leaving 24 generic native IIFEs. Consumer supplies compatible native labels/markup and independent art, reviews actual contrast/focus and isolated document. Do not assume source keyboard evidence transfers to arbitrary markup. Installed JS/CSS path provenance and browser behavior checks separate from accessibility conformance. See [Testing](TESTING.md), [Architecture](ARCHITECTURE.md) and [Support](../SUPPORT.md).
