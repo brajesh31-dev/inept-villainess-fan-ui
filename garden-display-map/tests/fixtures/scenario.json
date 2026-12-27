@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-display-map",
+  "scenario": "Six mock area slots initialized Empty. Clicking places selected display; duplicate display moved from old slot to chosen slot. Existing target display displaced, not relocated. Empty clears only selected area; Clear resets all. Fictional layout only, not real route or event setup.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 DISPLAYED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Area 1 Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 DISPLAYED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Area 2 Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 DISPLAYED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#display",
+        "value": "Silk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 DISPLAYED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Area 2 Poetry"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 DISPLAYED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 DISPLAYED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
