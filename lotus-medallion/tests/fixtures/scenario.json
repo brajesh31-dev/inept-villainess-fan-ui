@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "lotus-medallion",
+  "scenario": "Count 4–16 and native ink rebuild backing circle, repeated rotated ellipse petals and center. Low-opacity overlapping petal shapes decorative only; summary petal count unaffected by color. No official emblem, credential, botanical identification or export.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 PETALS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "12"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 PETALS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PETALS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
